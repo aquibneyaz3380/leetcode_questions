@@ -105,6 +105,7 @@ Data-Structures-and-Algorithms in CPP
 | [0031-next-permutation](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0088-merge-sorted-array) |
@@ -217,6 +218,7 @@ Data-Structures-and-Algorithms in CPP
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0088-merge-sorted-array) |
 | [0347-top-k-frequent-elements](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0347-top-k-frequent-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -289,6 +291,7 @@ Data-Structures-and-Algorithms in CPP
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0283-move-zeroes) |
@@ -528,4 +531,12 @@ Data-Structures-and-Algorithms in CPP
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/1201-ugly-number-iii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
