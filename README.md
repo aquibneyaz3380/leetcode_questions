@@ -85,6 +85,7 @@ Data-Structures-and-Algorithms in CPP
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3693-climbing-stairs-ii) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3699-number-of-zigzag-arrays-i) |
 ## Prefix Sum
@@ -155,6 +156,7 @@ Data-Structures-and-Algorithms in CPP
 | [3331-find-subtree-sizes-after-changes](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3513-number-of-unique-xor-triplets-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -286,6 +288,7 @@ Data-Structures-and-Algorithms in CPP
 |  |
 | ------- |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3286-find-a-safe-walk-through-a-grid) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Shortest Path
 |  |
 | ------- |
@@ -383,6 +386,7 @@ Data-Structures-and-Algorithms in CPP
 | [0078-subsets](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0078-subsets) |
 | [0645-set-mismatch](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0645-set-mismatch) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3513-number-of-unique-xor-triplets-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -544,4 +548,12 @@ Data-Structures-and-Algorithms in CPP
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/0075-sort-colors) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aquibneyaz3380/leetcode_questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
